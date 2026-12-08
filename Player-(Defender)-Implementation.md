@@ -42,6 +42,16 @@ The player should be able to continue playing until all available lives have bee
 | Boolean Values | Represent either True or False. | Used to manage game states and check whether certain conditions are met. |
 | Pygame Rectangles | Represent objects using rectangular areas. | Used to define the player's position and assist with collision detection. |
 
+4. CHALLENGES FACED
 
+During development, I encountered challenges when implementing the shooting mechanics and collision detection. I needed to ensure that multiple bullets could be fired without interfering with each other.
+
+I also had to test the collision detection to make sure that bullets were correctly removed when hitting aliens and that the player’s lives decreased when hit by enemy bullets.
+
+Another adjustment I made was improving the player’s appearance and colour so that it was more visible against the background.
+
+I addressed these challenges by testing different parts of the code, identifying errors and making adjustments where necessary.
+
+5. 
 
 
