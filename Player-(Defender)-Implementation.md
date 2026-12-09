@@ -70,6 +70,7 @@ The player functionality was tested to ensure that all implemented features work
 | 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |  |
 
 6. REFLECTIONS
+
 Working on the player implementation helped me improve my understanding of Python and Pygame. I gained practical experience using variables, functions, loops, conditional statements, lists and collision detection.
 
 I also developed my problem-solving and debugging skills by identifying errors and testing different features to ensure they worked correctly.
