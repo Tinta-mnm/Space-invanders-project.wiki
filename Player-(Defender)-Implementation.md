@@ -10,22 +10,23 @@ The player should be able to continue playing until all available lives have bee
 
 2.DEVELOPMENT AND IMPLEMENTATION 
 
-* Creating and positioning the player.
+During development, I worked on several features of the player.
 
-* Implementing left and right movement.
+* Player Movement
 
-* Adding keyboard controls.
+I made the player’s movement using keyboard inputs. The player can move left and right using the arrow keys. I also ensured that the player stays within the boundaries of the game window.
 
-* Creating the player bullets.
+* Player Shooting
 
-* Allowing multiple bullets to exist on the screen simultaneously.
+I made the shooting functionality using the spacebar. The player can shoot multiple bullets continuously rather than being restricted to one bullet at a time. A list is used to manage the bullets while they move upwards across the screen.
 
-* Implementing a firing cooldown.
+* Collision Detection
 
-* Detecting collisions between player bullets and aliens.
+I made collision detection to identify when the player’s bullets hit the alien invaders. When a collision occurs, the alien is destroyed and removed from the game.
 
-* Implementing the lives and respawning system.
+* Player Lives and Respawning
 
+I made lives system where the player loses a life when hit by an enemy bullet. The player then respawns so that gameplay can continue until all available lives have been lost.
 
 3. PROGRAMMING CONCEPTS USED
 
@@ -52,6 +53,25 @@ Another adjustment I made was improving the player’s appearance and colour so 
 
 I addressed these challenges by testing different parts of the code, identifying errors and making adjustments where necessary.
 
-5. 
+5. TESTING 
 
+The player functionality was tested to ensure that all implemented features worked as expected. Different tests were carried out to check player movement, shooting mechanics, collision detection and the lives system.
 
+| Test No. | Test Description | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| 1 | Move player left | Player moves towards the left side of the screen. | Player successfully moves left when the left arrow key is pressed. |  |
+| 2 | Move player right | Player moves towards the right side of the screen. | Player successfully moves right when the right arrow key is pressed. |  |
+| 3 | Player boundary check | Player stays within the game window. | Player cannot move beyond the screen boundaries. | |
+| 4 | Player shooting | Player fires bullets when the spacebar is pressed. | Bullets successfully fire when the spacebar is pressed. |  |
+| 5 | Continuous shooting | Multiple bullets can appear on the screen simultaneously. | Multiple bullets appear on the screen while shooting continuously. |  |
+| 6 | Player bullet collision | Alien disappears when hit by a player bullet. | Alien is successfully removed after being hit. |  |
+| 7 | Enemy bullet collision | Player loses a life when hit by an enemy bullet. | Player's remaining lives decrease after being hit. | |
+| 8 | Player respawning | Player reappears after losing a life. | Player successfully respawns after being hit. |  |
+| 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |  |
+
+6. REFLECTIONS
+Working on the player implementation helped me improve my understanding of Python and Pygame. I gained practical experience using variables, functions, loops, conditional statements, lists and collision detection.
+
+I also developed my problem-solving and debugging skills by identifying errors and testing different features to ensure they worked correctly.
+
+Overall, this task helped me understand how different programming concepts can be combined to create an interactive game.
