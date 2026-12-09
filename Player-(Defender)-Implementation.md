@@ -59,15 +59,15 @@ The player functionality was tested to ensure that all implemented features work
 
 | Test No. | Test Description | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
-| 1 | Move player left | Player moves towards the left side of the screen. | Player successfully moves left when the left arrow key is pressed. |  |
-| 2 | Move player right | Player moves towards the right side of the screen. | Player successfully moves right when the right arrow key is pressed. |  |
-| 3 | Player boundary check | Player stays within the game window. | Player cannot move beyond the screen boundaries. | |
-| 4 | Player shooting | Player fires bullets when the spacebar is pressed. | Bullets successfully fire when the spacebar is pressed. |  |
-| 5 | Continuous shooting | Multiple bullets can appear on the screen simultaneously. | Multiple bullets appear on the screen while shooting continuously. |  |
-| 6 | Player bullet collision | Alien disappears when hit by a player bullet. | Alien is successfully removed after being hit. |  |
-| 7 | Enemy bullet collision | Player loses a life when hit by an enemy bullet. | Player's remaining lives decrease after being hit. | |
-| 8 | Player respawning | Player reappears after losing a life. | Player successfully respawns after being hit. |  |
-| 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |  |
+| 1 | Move player left | Player moves towards the left side of the screen. | Player successfully moves left when the left arrow key is pressed. | tested and passed |
+| 2 | Move player right | Player moves towards the right side of the screen. | Player successfully moves right when the right arrow key is pressed. | tested and passed |
+| 3 | Player boundary check | Player stays within the game window. | Player cannot move beyond the screen boundaries. |tested and passed |
+| 4 | Player shooting | Player fires bullets when the spacebar is pressed. | Bullets successfully fire when the spacebar is pressed. | tested and passed  |
+| 5 | Continuous shooting | Multiple bullets can appear on the screen simultaneously. | Multiple bullets appear on the screen while shooting continuously. | tested and passed|
+| 6 | Player bullet collision | Alien disappears when hit by a player bullet. | Alien is successfully removed after being hit. | tested and passed |
+| 7 | Enemy bullet collision | Player loses a life when hit by an enemy bullet. | Player's remaining lives decrease after being hit. |tested and passed |
+| 8 | Player respawning | Player reappears after losing a life. | Player successfully respawns after being hit. | tested and passed|
+| 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |in progress|
 
 6. REFLECTIONS
 
