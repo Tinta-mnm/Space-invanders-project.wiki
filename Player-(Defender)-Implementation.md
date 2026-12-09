@@ -67,7 +67,10 @@ The player functionality was tested to ensure that all implemented features work
 | 6 | Player bullet collision | Alien disappears when hit by a player bullet. | Alien is successfully removed after being hit. | tested and passed |
 | 7 | Enemy bullet collision | Player loses a life when hit by an enemy bullet. | Player's remaining lives decrease after being hit. |tested and passed |
 | 8 | Player respawning | Player reappears after losing a life. | Player successfully respawns after being hit. | tested and passed|
-| 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |in progress|
+| 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |tested and passed|
+
+
+<img width="580" height="452" alt="Screenshot 2026-12-09 215103" src="https://github.com/user-attachments/assets/e93e9851-5a5c-413d-bd09-f6f3fcfa5603" />
 
 6. REFLECTIONS
 
