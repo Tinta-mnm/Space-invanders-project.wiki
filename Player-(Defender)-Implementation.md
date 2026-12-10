@@ -78,8 +78,7 @@ The player functionality was tested to ensure that all implemented features work
 | 8 | Player respawning | Player reappears after losing a life. | Player successfully respawns after being hit. | tested and passed|
 | 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |tested and passed|
 
-
-[Screen Recording 2026-12-09 232437.zip](https://github.com/user-attachments/files/36131023/Screen.Recording.2026-12-09.232437.zip)
+[Screen Recording 2026-12-09 232437.zip](https://github.com/user-attachments/files/36132207/Screen.Recording.2026-12-09.232437.zip)
 
 
 6. REFLECTIONS
