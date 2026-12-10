@@ -8,6 +8,8 @@ The requirement involved allowing the player to be able to move side to side, sh
 
 The player should be able to continue playing until all available lives have been used.
 
+<img width="576" height="455" alt="Screenshot 2026-12-08 203941" src="https://github.com/user-attachments/assets/ebd276ee-86b4-41c2-b214-f8a45be25bd0" />
+
 2.DEVELOPMENT AND IMPLEMENTATION 
 
 During development, I worked on several features of the player.
@@ -28,6 +30,7 @@ I made collision detection to identify when the player’s bullets hit the alien
 
 I made lives system where the player loses a life when hit by an enemy bullet. The player then respawns so that gameplay can continue until all available lives have been lost.
 
+
 3. PROGRAMMING CONCEPTS USED
 
 | Programming Concept | Explanation | How It Was Used in the Game |
@@ -47,11 +50,17 @@ I made lives system where the player loses a life when hit by an enemy bullet. T
 
 During development, I encountered challenges when implementing the shooting mechanics and collision detection. I needed to ensure that multiple bullets could be fired without interfering with each other.
 
-I also had to test the collision detection to make sure that bullets were correctly removed when hitting aliens and that the player’s lives decreased when hit by enemy bullets.
+One of the challenges I encountered during development was that the player's bullets were passing through the barriers without causing any damage. I needed to improve the collision detection so that the player's bullets could interact with the barriers correctly.
+
+I worked on the collision detection to make sure that when a player's bullet hits a barrier, the barrier is reduced or damaged.
+
+This helped me understand the importance of collision detection and how different game objects interact with each other.
 
 Another adjustment I made was improving the player’s appearance and colour so that it was more visible against the background.
 
 I addressed these challenges by testing different parts of the code, identifying errors and making adjustments where necessary.
+
+
 
 5. TESTING 
 
@@ -70,7 +79,8 @@ The player functionality was tested to ensure that all implemented features work
 | 9 | Game over | Game ends when all player lives are lost. | Game over screen appears after all lives are lost. |tested and passed|
 
 
-<img width="580" height="452" alt="Screenshot 2026-12-09 215103" src="https://github.com/user-attachments/assets/e93e9851-5a5c-413d-bd09-f6f3fcfa5603" />
+[Screen Recording 2026-12-09 232437.zip](https://github.com/user-attachments/files/36131023/Screen.Recording.2026-12-09.232437.zip)
+
 
 6. REFLECTIONS
 
