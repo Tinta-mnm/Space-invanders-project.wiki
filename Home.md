@@ -1,4 +1,4 @@
-Welcome to the Space-invanders-project wiki!
+Welcome to the Space-Invanders Project Wiki!
 
 This project involves developing a Christmas-themed version of the classic Space Invaders arcade game using Python and the Pygame library.
 
@@ -17,7 +17,7 @@ The main objectives of this game are to:
 
 GROUP WORK
 
-Each group member is responsible for implementing one of the requirements outlined in the COM4008 assignment brief.
+Each group member is responsible for implementing one of the requirements outlined in the COM4008 Programming Concepts Assignment brief.
 
 
 
