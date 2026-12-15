@@ -40,6 +40,7 @@ The very start of my code:
             4.Challenges Faced:
               Throughout my coding, I encountered several of challenges which included positioning the four barriers evenly across the screen, understanding the y and x increasing and decreasing. For me to overcome these challenges I referred back to my lecture video while watching YouTube Videos as well. Another challenge, I faced was implementing the collision detectors to ensure each bullet was affected but they never disappeared. To fix this issue, I adjusted the dimensions of the barriers to ensure they were affected during game play.
            5. Testing and Teamwork:
+                  After my section of the code was finished, I decide to do some trial and error just in case anything goes wrong. As shown in my GitHub, I tried to document every change and error I had encountered being that would be testing barrier damage, collision detection, color change, barrier shape and structure change, testing code with other as well as creating a test bullet by using Pygame. 
 
            6. Testing Table:
 
