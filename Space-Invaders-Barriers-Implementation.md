@@ -54,9 +54,15 @@ Testing Number: | Testing                Description: | Expected   �
 4 | Barrier Health Detection | Health should decrease, while color   changes every time the barrier has been hit
 5 | Player bullet collision | Barriers should diminish when the bullets hit after   three
 6 | Laser collision | Barriers should diminish when the   laser hit after three
+           - Testing the aliens and the Barriers: 
+<img width="574" height="446" alt="Screenshot 2026-12-14 195950" src="https://github.com/user-attachments/assets/64ed6e73-41a2-41d3-92a0-f66a6d95c626" />
+             - Integrating everyone final code:
+<img width="412" height="340" alt="Screenshot 2026-12-14 200031" src="https://github.com/user-attachments/assets/52628984-2974-4780-b6d2-203a734a9f1a" />
+
 
            7. Conclusion (Reflections):
                  Developing the Space Invaders Game made me realize that organization and communication is very important while working with others. I was able to apply the knowledge I learned previously in Visual Basics and combine it with Nicks teaching in Python and Pygame. To add, I was able to overcome my challenges with multiple testing techniques, YouTube and lecture notes.
+
 
          
 
