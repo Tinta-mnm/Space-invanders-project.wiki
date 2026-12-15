@@ -8,6 +8,6 @@ Maya Proverbs
     The overall purpose of these four barriers is to provide protection for the player during the game.
 
     Design Implementation of the Barriers:
-      Before coding and implementing my four barriers I decided to create a flowchart based on my assigned requirements. I also did research of my own about the original Space Invaders   
-     
+      Before coding and implementing my four barriers I decided to create a flowchart based on my assigned requirements. I also did research of my own about the original Space Invaders.   
+      During the development stage, I worked on several of different feature of the four green barriers
      
