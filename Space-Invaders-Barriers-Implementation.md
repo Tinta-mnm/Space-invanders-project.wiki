@@ -55,6 +55,10 @@ Testing Number: | Testing                Description: | Expected   �
 5 | Player bullet collision | Barriers should diminish when the bullets hit after   three
 6 | Laser collision | Barriers should diminish when the   laser hit after three
 
+           7. Conclusion (Reflections):
+                 Developing the Space Invaders Game made me realize that organization and communication is very important while working with others. I was able to apply the knowledge I learned previously in Visual Basics and combine it with Nicks teaching in Python and Pygame. To add, I was able to overcome my challenges with multiple testing techniques, YouTube and lecture notes.
+
+         
 
 
 
