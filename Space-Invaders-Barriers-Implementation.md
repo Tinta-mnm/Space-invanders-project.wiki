@@ -35,6 +35,9 @@ Pygame                 Rectangles | I used Pygame rectangle to help 
 Functions | I used functions as well as methods to define my barriers | I implemented functions to design and identify the barrier   damage, and collision detection
 Collision                  Detection | I used Collison Detection to determine   whether the objects overlap with each other | I implemented collision detection   between the bullets/lasers and my four green barriers
 
+The very start of my code:
+<img width="679" height="536" alt="eab538a1-b9e3-4d1b-8435-d80e8551e386" src="https://github.com/user-attachments/assets/84a45463-7267-42a4-a623-6aec12fede2d" />
+
 
 
 
