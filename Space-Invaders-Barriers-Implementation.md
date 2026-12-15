@@ -56,7 +56,7 @@ Testing Number: | Testing                Description: | Expected   �
 6 | Laser collision | Barriers should diminish when the   laser hit after three
            - Testing the aliens and the Barriers: 
 <img width="574" height="446" alt="Screenshot 2026-12-14 195950" src="https://github.com/user-attachments/assets/64ed6e73-41a2-41d3-92a0-f66a6d95c626" />
-             - Integrating everyone final code:
+             - Integrating everyones final code:
 <img width="412" height="340" alt="Screenshot 2026-12-14 200031" src="https://github.com/user-attachments/assets/52628984-2974-4780-b6d2-203a734a9f1a" />
 
 
