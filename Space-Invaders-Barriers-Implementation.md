@@ -39,6 +39,20 @@ The very start of my code:
 <img width="679" height="536" alt="eab538a1-b9e3-4d1b-8435-d80e8551e386" src="https://github.com/user-attachments/assets/84a45463-7267-42a4-a623-6aec12fede2d" />
             4.Challenges Faced:
               Throughout my coding, I encountered several of challenges which included positioning the four barriers evenly across the screen, understanding the y and x increasing and decreasing. For me to overcome these challenges I referred back to my lecture video while watching YouTube Videos as well. Another challenge, I faced was implementing the collision detectors to ensure each bullet was affected but they never disappeared. To fix this issue, I adjusted the dimensions of the barriers to ensure they were affected during game play.
+           5. Testing and Teamwork:
+
+           6. Testing Table:
+
+Testing Number: | Testing                Description: | Expected                   Results:
+-- | -- | --
+1 | This included how barriers looked and positioned | Four evenly spaced green barriers
+2 | Finding the correct barrier dimensions | Four green barriers fit appropriately   on the game screen
+3 | Collison Detection | Collision causes damages, while if not being hit   causes no damage
+4 | Barrier Health Detection | Health should decrease, while color   changes every time the barrier has been hit
+5 | Player bullet collision | Barriers should diminish when the bullets hit after   three
+6 | Laser collision | Barriers should diminish when the   laser hit after three
+
+
 
 
 
