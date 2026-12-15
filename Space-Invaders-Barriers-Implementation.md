@@ -2,12 +2,11 @@ Maya Proverbs
 
      1. Barriers Implementation 
 
-
-    Requirements:
+       Requirements:
        In the COM4008 Programming Concepts Assignment brief my requirement was to create four green barriers that should diminish every time they are shot by both the invader and the defender/player.
     The overall purpose of these four barriers is to provide protection for the player during the game.
 
-    Design Implementation of the Barriers:
+      Design Implementation of the Barriers:
       Before coding and implementing my four barriers I decided to create a flowchart based on my assigned requirements. I also did research of my own about the original Space Invaders.   
       During the development stage, I worked on several of different feature of the four green barriers such as:
             1. Barrier Design: 
@@ -22,5 +21,9 @@ Maya Proverbs
             4. Collision Needed:
                    In order to test my barriers damage and health, I used Pygame's colliderect() to determine whether a barrier has been hit by a bullet and when this is happening the health of the barrier should decrease as well as have a color change.
 <img width="592" height="450" alt="Screenshot 2026-12-06 181519" src="https://github.com/user-attachments/assets/0c88365a-6643-4b75-ac55-256cece354e0" />
+
+       Programming Concepts Use:
+
+
 
      
