@@ -26,7 +26,7 @@ Maya Proverbs
 
 Programming  Concepts: | Explanation: | How did I   implement this   into my Barries?
 -- | -- | --
-Classes | I used   classes to define my barriers making them a blueprint for my objects | I   implemented classes into my barriers by using Barrier() class
+Classes | I used   classes to define my barriers making them a blueprint for my objects | I   implemented classes into my barriers by using Barriers() class
 Variables | I used variables to store information that   can be changed throughout the game | I implemented variables into my barriers   by storing the variables in x and y values by remaining their barrier health.
 Objects | I used objects that have their own attributes which   can be defined within a class | I implemented objects into my barriers by creating   each barrier to their own x and y value
 Loops | I created a Nested Loop which is   a loop within a loop | I implemented Loops by defining   the rows between each columns of each individual barrier
