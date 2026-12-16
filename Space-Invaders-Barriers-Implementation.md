@@ -46,7 +46,7 @@ The very start of my code:
 
            6. Testing Table:
 
-Testing Number: | Testing                Description: | Expected                   Results:
+Testing Number: | Testing                Description: | Expected                   
 -- | -- | --
 1 | This included how barriers looked and positioned | Four evenly spaced green barriers
 2 | Finding the correct barrier dimensions | Four green barriers fit appropriately   on the game screen
@@ -56,6 +56,14 @@ Testing Number: | Testing                Description: | Expected   �
 6 | Laser collision | Barriers should diminish when the   laser hit after three
            - Testing the aliens and the Barriers: 
 <img width="574" height="446" alt="Screenshot 2026-12-14 195950" src="https://github.com/user-attachments/assets/64ed6e73-41a2-41d3-92a0-f66a6d95c626" />
+
+Results:
+1. Eventually Passed
+2. Failed after 4 times
+3. Passed once integrated
+4. Passed
+5. Failed once integration testing - had to fix my code to meet Tintina's code 
+6. Passed
              - Integrating everyones final code:
 <img width="412" height="340" alt="Screenshot 2026-12-14 200031" src="https://github.com/user-attachments/assets/52628984-2974-4780-b6d2-203a734a9f1a" />
 
