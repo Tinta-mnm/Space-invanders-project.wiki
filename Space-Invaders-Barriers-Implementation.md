@@ -22,14 +22,14 @@ Maya Proverbs
                    In order to test my barriers damage and health, I used Pygame's colliderect() to determine whether a barrier has been hit by a bullet and when this is happening the health of the barrier should decrease as well as have a color change.
 <img width="592" height="450" alt="Screenshot 2026-12-06 181519" src="https://github.com/user-attachments/assets/0c88365a-6643-4b75-ac55-256cece354e0" />
 
-                        3. Programming Concepts Use:
+                        3. Programming Concepts Used:
 
-Programming  Concepts: | Explanation: | How did I   implement this   into my Barries?
+Programming Concepts: | Explanation: | How did I   implement this   into my Barries?
 -- | -- | --
 Classes | I used   classes to define my barriers making them a blueprint for my objects | I   implemented classes into my barriers by using Barriers() class
-Variables | I used variables to store information that   can be changed throughout the game | I implemented variables into my barriers   by storing the variables in x and y values by remaining their barrier health.
-Objects | I used objects that have their own attributes which   can be defined within a class | I implemented objects into my barriers by creating   each barrier to their own x and y value
-Loops | I created a Nested Loop which is   a loop within a loop | I implemented Loops by defining   the rows between each columns of each individual barrier
+Variables | I used variables to store information that   can be changed throughout the game | I implemented variables into my barriers   by storing the variables in x and y values by remaining their barrier health and colors.
+Objects | I used objects that have their own attributes which   can be defined within a class | I implemented objects into my barriers by creating   each barrier to their own x and y value with its own positioning and heath while keeping the same methods.
+Loops | I created a Nested Loop which is loop within a loop | I implemented Loops by defining   the rows between each column of each individual barrier using the 10 columns 
 2d-Arrays | I created 2d-Arrays to store information within the   rows and columns | I implemented 2d-Arrays to define my barrier shape   and their health
 Pygame                 Rectangles | I used Pygame rectangle to help   me define my barrier shape | I implemented Pygame Rectangles   to first define my barrier width and size before I made the barrier actually   shape
 Functions | I used functions as well as methods to define my barriers | I implemented functions to design and identify the barrier   damage, and collision detection
@@ -64,7 +64,9 @@ Results:
 4. Passed
 5. Failed once integration testing - had to fix my code to meet Tintina's code 
 6. Passed
-             - Integrating everyones final code:
+     Although most of my test passed, I did have trouble making adjustments to fit my other teammates code due to the fact that we used to different methods and ideas of how we are going to work through our code. After this mistake I realized the importance of testing your code first as some problems were not defined until everyone started putting their code together. Finally, at the end all six-testing passed in order for our game to work.
+
+             - Integrating everyone's final code:
 <img width="412" height="340" alt="Screenshot 2026-12-14 200031" src="https://github.com/user-attachments/assets/52628984-2974-4780-b6d2-203a734a9f1a" />
 
 
