@@ -45,7 +45,13 @@ I also set another game constant for fps to help know how much frames the game w
 
 bullet settings 
 i set the bullet speed, as well as the measurements, these are constants as they wont be changed later on in the program. i set the measurements to 2 pixels for the width and for the height 10. i also set the speed for bullets to be different so it enables them to move up/ down on the screen. i had to set the players bullets to be negative so they can travel up he screen towards the aliens. 
-and i set a maxiumum for player bullets so the player cant just spam bullets, pacing the game out 
+and i set a maximum for player bullets so the player cant just spam bullets, pacing the game out 
+
+i also set the measurements for the aliens to set the height and movements, to ensure they are measured on the screen, as well as how far they drop when they hit a wall and the speed before increase.
+
+alien types and scoring systems 
+i set these so i have 3 distinct aliens as well as them being different shapes, having different colours, and scores. them being an alien,crab and octopus.
 <img width="1560" height="1299" alt="image" src="https://github.com/user-attachments/assets/8c375cb7-810a-4ef0-8724-26f247a9fb37" />
 
+drawing 
 
