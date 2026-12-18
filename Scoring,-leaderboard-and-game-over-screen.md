@@ -42,17 +42,8 @@ now after saving, the final version also calls get_top_five() and stores the res
 
 Rebuilding the barriers in reset_game().
 Originally i tried to rebuild the barriers with a loop over NUM_BARRIERS and a space value but because i forgot to define it i kept getting errors which made me think i did it wrong so i just remade the barriers at fixed positions (the same ones used at the start)   
-"""for i in range(NUM_BARRIERS):
-        barriers.append(Barriers(spacing*(i+1) - 24, BARRIER_Y))"""
-    for barrier in barriers: # clear up loop
-        del barrier
-    barriers.clear()
-    barrier1 = Barriers(64,BARRIER_Y)
-    barrier2 = Barriers(244,BARRIER_Y)
-    barrier3 = Barriers(424,BARRIER_Y)
-    barrier4 = Barriers(604,BARRIER_Y)
+<img width="442" height="182" alt="Screenshot 2026-12-18 at 12 45 29" src="https://github.com/user-attachments/assets/3311f66f-2ba2-4c79-85b1-3b5119de632a" />
 
-    barriers = [barrier1, barrier2, barrier3, barrier4]
 
 Respawn invulnerability - 
 i changed the FPS so i could check the leaderboard faster but i changed it back once i was done 
