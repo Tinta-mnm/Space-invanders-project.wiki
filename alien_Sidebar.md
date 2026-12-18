@@ -81,4 +81,6 @@ these would be used to help with the UI, and scores/leaderboard
 
 **helper functions ** and **enemy speed **
 
-enemy speed
+enemy speed was in a function called get_enemy_speed()  to control the aliens speed so the speed increases as each alien dies and gradually increase the speed. i used sum to  make sure that it counts the amount of aliens that are alive when doing the calculation. the reason on doing this is to increase the difficulty for the player as the game continues to help keep the game more thrilling and less repetitive. 
+
+_**main game loop**_
