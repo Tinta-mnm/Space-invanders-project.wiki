@@ -50,8 +50,10 @@ and i set a maximum for player bullets so the player cant just spam bullets, pac
 i also set the measurements for the aliens to set the height and movements, to ensure they are measured on the screen, as well as how far they drop when they hit a wall and the speed before increase.
 
 alien types and scoring systems 
-i set these so i have 3 distinct aliens as well as them being different shapes, having different colours, and scores. them being an alien,crab and octopus.
+i set these so i have 3 distinct aliens as well as them being different shapes, having different colours, and scores. them being an alien, crab and octopus.
 <img width="1560" height="1299" alt="image" src="https://github.com/user-attachments/assets/8c375cb7-810a-4ef0-8724-26f247a9fb37" />
 
 drawing 
+
+to draw the aliens i used: def draw_alien(surface, x, y, alien_type): to  be responsible for ensuring the aliens appear on the UI when the program is run x ,y, alien_type would be used through-ought the function to clarify the positions and what type of alien is being called 
 
