@@ -55,5 +55,15 @@ i set these so i have 3 distinct aliens as well as them being different shapes, 
 
 drawing 
 
-to draw the aliens i used: def draw_alien(surface, x, y, alien_type): to  be responsible for ensuring the aliens appear on the UI when the program is run x ,y, alien_type would be used through-ought the function to clarify the positions and what type of alien is being called 
+to draw the aliens i used: def draw_alien(surface, x, y, alien_type): to  be responsible for ensuring the aliens appear on the UI when the program is run x ,y, alien_type would be used through-ought the function to clarify the positions and what type of alien is being called.
+
+alien patterns 
+the alien patters use nested lists to create pixel-art designs. each pattern is supposed to hold a row of 0's and 1's to represent an image, 1 representing there would be the colour and 0 the absence.
+
+drawing pixels
+in this section two nested for loops are used through out the process moving between each row ,while the other loop checks every pixel individually in the row. when the statemnt contains a 1 it draws a small rectangle using pygame.draw.rect
+
+<img width="1610" height="1842" alt="image" src="https://github.com/user-attachments/assets/75b55d97-6189-47b3-98c7-d7665393c6e2" />
+
+
 
