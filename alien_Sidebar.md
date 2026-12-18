@@ -88,4 +88,8 @@ enemy speed was in a function called get_enemy_speed()  to control the aliens sp
 _**main game loop**_
 the games main loop is in charge of running the game till it ends or the player quits.  it checks what the player inputs, updates the screen , moves in game objects, as well as handling the displays.
 using a while loop makes the game continuously repeat until on of the conditions to end the program is met.
+in the main loop i called the functions that was made before, keeping the code easier to maintain and interpret.
+
+in the main loop i included event handling so the game knows when to end, and close the screen. by using pygame.quit and  sys.exit()
+
 Screen.Recording.2026-12-09.232437.zip
