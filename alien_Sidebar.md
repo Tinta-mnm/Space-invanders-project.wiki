@@ -66,4 +66,13 @@ in this section two nested for loops are used through out the process moving bet
 <img width="1610" height="1842" alt="image" src="https://github.com/user-attachments/assets/75b55d97-6189-47b3-98c7-d7665393c6e2" />
 
 
+**creating game objects **
+_alien formation _
+
+the enemies list  is used to store all the enemies  at the start of the game in a formation containing 3 rows of the different alien types. 
+
+bullet lists
+the lists of alien and player bullets woudl be displayed on the screen
+
+game variables
 
