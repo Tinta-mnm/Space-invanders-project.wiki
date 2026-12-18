@@ -10,12 +10,17 @@ High score - hi_score is loaded from leaderboard.txt at the start of when the ga
 if score > hi_score: 
 hi_score = score
 but once i learnt what max did i thought it would look cleaner. Anyway, this is so the HUD shows the new high score as soon as the score surpasses it
+<img width="287" height="104" alt="Screenshot 2026-12-18 at 12 38 24" src="https://github.com/user-attachments/assets/c7ef2c08-256e-4149-9732-5035d508e820" />
 
 HUD - the score and high score are drawn at the top of the screen as 6 digit numbers, using f"{scoring_varibale:06d} and the remaining lives are shown at the bottom
+<img width="626" height="151" alt="Screenshot 2026-12-18 at 12 39 14" src="https://github.com/user-attachments/assets/3662c165-0cd7-4153-9e93-cfe087c9ab45" />
 
 Game over and win screen - when game_over is True, the game stops updating and shows the result. Either "GAME OVER" in red or "YOU WIN" in green, "NEW HIGH SCORE!" is printed if the score is higher than hi_at_start, this is also where the leaderboard is shown, the score is saved once per game at the end using score_saved.
+<img width="659" height="514" alt="Screenshot 2026-12-18 at 12 39 45" src="https://github.com/user-attachments/assets/76790667-4a54-42f8-92d9-4b3a36476429" />
 
 Reset - the reset_game() rebuilds the aliens and barriers, clears both bullet lists, and resets the score, lives, player position, alien direction, invulnerability and timers, i also implemented a "Press R to restart" prompt which allows the user to start a fresh game without having to reopen 
+<img width="671" height="646" alt="Screenshot 2026-12-18 at 12 42 13" src="https://github.com/user-attachments/assets/34821487-1b6e-47b5-8448-7250881386ce" />
+<img width="350" height="18" alt="Screenshot 2026-12-18 at 12 43 15" src="https://github.com/user-attachments/assets/5ccfec88-acdf-4632-8c14-3810a9c95fd9" />
 
 Leaderboard - (in leaderboard.py)
 for the leaderboard i used 4 functions
