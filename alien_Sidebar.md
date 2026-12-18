@@ -5,6 +5,8 @@ contribution : aliens
 
 **introduction **
 in this project i worked with 3 other people to create a game called space invaders in python, the aim of the game is for a player to be able to move side to side  while shooting alines, different aliens have different scores, the player should be able to shoot the aliens before they reach the barriers. The catch is the aliens speed increases as they die gradually.  the aliens  shoot back as well! the game includes alien types, a player, player and enemy bullets, collision detection, increasing enemy movement speed, and lastly a scoring system with a leaderboard.
+<img width="1152" height="910" alt="image" src="https://github.com/user-attachments/assets/4290a793-cb28-4868-97eb-c08b98d41b15" />
+
 
 the main features of the game include
 * 3 alien types
@@ -86,3 +88,4 @@ enemy speed was in a function called get_enemy_speed()  to control the aliens sp
 _**main game loop**_
 the games main loop is in charge of running the game till it ends or the player quits.  it checks what the player inputs, updates the screen , moves in game objects, as well as handling the displays.
 using a while loop makes the game continuously repeat until on of the conditions to end the program is met.
+Screen.Recording.2026-12-09.232437.zip
