@@ -1,0 +1,51 @@
+name : ryhann
+project : space invaders
+contribution : aliens 
+
+
+**introduction **
+in this project i worked with 3 other people to create a game called space invaders in python, the aim of the game is for a player to be able to move side to side  while shooting alines, different aliens have different scores, the player should be able to shoot the aliens before they reach the barriers. The catch is the aliens speed increases as they die gradually.  the aliens  shoot back as well! the game includes alien types, a player, player and enemy bullets, collision detection, increasing enemy movement speed, and lastly a scoring system with a leaderboard.
+
+the main features of the game include
+* 3 alien types
+* point values for every alien
+* player being able to shoot
+* aliens being able to shoot
+* aliens having a formation and changing directions 
+* aliens speed being able to increase when an alien dies
+* collision detection between the players, aliens, and bullets 
+* high score system and a leaderboard
+* game- over and victory conditions
+* player respawns while having a moment where they are not affected by alien bullets 
+
+
+**screen settings**
+    __imports __  
+
+import pygame
+import random
+import sys
+
+pygame was the main import that was being used throughout the code to help display graphics, handling what the player is putting into the game to make the invader move. Random was used to generate the random numbers to allow the aliens to shoot random bullets. Lastly, sys was used to close windows to end the game ect. 
+
+initialising pygame
+to ensure pygame  was operating i hd to use the pygame.init() to  ensure it was worked whenever i would like to use a different pygame function later on.
+<img width="1648" height="738" alt="image" src="https://github.com/user-attachments/assets/e99aeefb-5e96-4acd-a6f9-742dddd0a764" />
+
+next i had to do the screen dimentions whick would be very important for setting boundries for the alien, player, and bullets. the function pygame.display.set_mode() allows us to  set the title to space invaders
+
+game constants 
+* colour varibles
+i had defined alot of colours that ight have been used later on in the game like white,green, yelow ect
+i had to put them in the format(000,000,000) as thats how colours are represented from 0- 255
+<img width="1356" height="690" alt="image" src="https://github.com/user-attachments/assets/8ab8ae38-3cd9-4431-983c-780e9f475545" />
+
+I also set another game constant for fps to help know how much frames the game was going to move we set our game to 60 so it can have a retro game look like the original space invaders 
+
+
+bullet settings 
+i set the bullet speed, as well as the measurements, these are constants as they wont be changed later on in the program. i set the measurements to 2 pixels for the width and for the height 10. i also set the speed for bullets to be different so it enables them to move up/ down on the screen. i had to set the players bullets to be negative so they can travel up he screen towards the aliens. 
+and i set a maxiumum for player bullets so the player cant just spam bullets, pacing the game out 
+<img width="1560" height="1299" alt="image" src="https://github.com/user-attachments/assets/8c375cb7-810a-4ef0-8724-26f247a9fb37" />
+
+
