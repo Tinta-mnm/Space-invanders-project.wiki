@@ -6,8 +6,7 @@ What i built:
 Scoring - Each alien type is stored in the ALIEN_TYPES list with a colour and a point value assigned (key and value), so when the user hits an alien (in the collision section of the main loop), the according amount of points are added
 <img width="949" height="71" alt="Screenshot 2026-12-18 at 11 25 27" src="https://github.com/user-attachments/assets/6f8f1cd9-9810-4bc4-ba67-8aa9116c6bc6" />
 
-High score - hi_score is loaded from leaderboard.txt at the start of when the game runs with leaderboard.get_hi_score(). while the game is played its updated with hi_score = max(hi_score, score), initially i used if score > hi_score: but once i learnt what max did i thought it would look cleaner. Anyway, this is so the HUD 
-    hi_score = score    shows the new high score as soon as the score surpasses it
+High score - hi_score is loaded from leaderboard.txt at the start of when the game runs with leaderboard.get_hi_score(). while the game is played its updated with hi_score = max(hi_score, score), initially i used if score > hi_score: but once i learnt what max did i thought it would look cleaner. Anyway, this is so the HUD shows the new high score   hi_score = score    as soon as the score surpasses it
 
 HUD - the score and high score are drawn at the top of the screen as 6 digit numbers, using f"{scoring_varibale:06d} and the remaining lives are shown at the bottom
 
