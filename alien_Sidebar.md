@@ -84,4 +84,5 @@ these would be used to help with the UI, and scores/leaderboard
 enemy speed was in a function called get_enemy_speed()  to control the aliens speed so the speed increases as each alien dies and gradually increase the speed. i used sum to  make sure that it counts the amount of aliens that are alive when doing the calculation. the reason on doing this is to increase the difficulty for the player as the game continues to help keep the game more thrilling and less repetitive. 
 
 _**main game loop**_
-the games main loop is in charge of running the game till it ends or thevlayer quits.  it checks what the player inputs, updates the screen , moves in game objects, as well as handling the displays 
+the games main loop is in charge of running the game till it ends or the player quits.  it checks what the player inputs, updates the screen , moves in game objects, as well as handling the displays.
+using a while loop makes the game continuously repeat until on of the conditions to end the program is met.
