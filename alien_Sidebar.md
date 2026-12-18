@@ -72,7 +72,13 @@ _alien formation _
 the enemies list  is used to store all the enemies  at the start of the game in a formation containing 3 rows of the different alien types. 
 
 bullet lists
-the lists of alien and player bullets woudl be displayed on the screen
+the lists of alien and player bullets would be displayed on the screen
 
 game variables
+i entered all the variables the game would be using later on,  like the game over, game won, timers, frame counters ect
+these would be used to help with the UI, and scores/leaderboard
+<img width="1643" height="948" alt="image" src="https://github.com/user-attachments/assets/21bd047d-703b-4d8a-8f17-f3985058e214" />
 
+**helper functions ** and **enemy speed **
+
+enemy speed
